@@ -1,0 +1,9 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "pep621": { "rangeStrategy": "bump" },
+  "packageRules": [
+    { "matchManagers": ["pep621"], "matchUpdateTypes": ["minor", "patch"], "groupName": "python minor and patch" },
+    { "matchManagers": ["pep621"], "matchUpdateTypes": ["major"], "groupName": "python majors", "dependencyDashboardApproval": true }
+  ]
+}

@@ -1,9 +1,169 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
+  "extends": [
+    "config:recommended"
+  ],
   "rangeStrategy": "bump",
+  "minimumReleaseAge": "3 days",
   "packageRules": [
-    { "matchManagers": ["pep621", "poetry"], "matchUpdateTypes": ["minor", "patch"], "groupName": "python minor and patch" },
-    { "matchManagers": ["pep621", "poetry"], "matchUpdateTypes": ["major"], "groupName": "python majors", "dependencyDashboardApproval": true }
+    {
+      "matchManagers": [
+        "pep621"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "pep621 minor and patch",
+      "automerge": true
+    },
+    {
+      "matchManagers": [
+        "poetry"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "poetry minor and patch",
+      "automerge": true
+    },
+    {
+      "matchManagers": [
+        "pip_requirements"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "pip_requirements minor and patch",
+      "automerge": true
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "npm minor and patch",
+      "automerge": true
+    },
+    {
+      "matchManagers": [
+        "gradle"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "gradle minor and patch",
+      "automerge": true
+    },
+    {
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "dockerfile minor and patch",
+      "automerge": true
+    },
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "minor",
+        "patch"
+      ],
+      "groupName": "github-actions minor and patch",
+      "automerge": true
+    },
+    {
+      "matchManagers": [
+        "pep621"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "pep621 majors",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchManagers": [
+        "poetry"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "poetry majors",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchManagers": [
+        "pip_requirements"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "pip_requirements majors",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchManagers": [
+        "npm"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "npm majors",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchManagers": [
+        "gradle"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "gradle majors",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "dockerfile majors",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "groupName": "github-actions majors",
+      "dependencyDashboardApproval": true
+    },
+    {
+      "matchPackageNames": [
+        "httpx"
+      ],
+      "allowedVersions": "<0.28"
+    },
+    {
+      "matchPackageNames": [
+        "requests"
+      ],
+      "allowedVersions": "<2.32"
+    }
   ]
 }
